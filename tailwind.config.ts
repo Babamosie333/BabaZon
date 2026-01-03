@@ -1,3 +1,4 @@
+// tailwind.config.ts
 import type { Config } from "tailwindcss";
 
 const config: Config = {
@@ -9,8 +10,11 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        background: "var(--background)",
-        foreground: "var(--foreground)",
+        amazon_blue: "#232F3E",
+        "amazon_blue-light": "#37475A",
+        "amazon_blue-dark": "#131921",
+        amazon_yellow: "#FF9900",
+        amazon_light: "#F7F7F7",
       },
     },
   },
